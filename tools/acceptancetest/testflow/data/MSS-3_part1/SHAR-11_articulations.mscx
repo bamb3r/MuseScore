@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<museScore version="5.00">
+<programVersion>5.0.0</programVersion>
+<Score>
+<Division>480</Division>
+<Style><pageWidth>8.27</pageWidth><pageHeight>11.69</pageHeight><Spatium>1.5</Spatium></Style>
+<showInvisible>1</showInvisible><showUnprintable>1</showUnprintable><showFrames>1</showFrames><showMargins>0</showMargins>
+<metaTag name="workTitle">SHAR-11_articulations</metaTag>
+<Part id="1">
+<Staff id="1"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Piccolo 1</trackName>
+<Instrument id="piccolo"><InstrumentLabel><longName>Piccolo</longName><shortName>Picc.</shortName><number>1</number></InstrumentLabel><trackName>Piccolo</trackName><instrumentId>wind.flutes.flute.piccolo</instrumentId><concertClef>G8va</concertClef><transposingClef>G</transposingClef><transposeDiatonic>7</transposeDiatonic><transposeChromatic>12</transposeChromatic><Channel><program value="72"/></Channel></Instrument>
+</Part>
+<Part id="2">
+<Staff id="2"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Piccolo 2</trackName>
+<Instrument id="piccolo"><InstrumentLabel><longName>Piccolo</longName><shortName>Picc.</shortName><number>2</number></InstrumentLabel><trackName>Piccolo</trackName><instrumentId>wind.flutes.flute.piccolo</instrumentId><concertClef>G8va</concertClef><transposingClef>G</transposingClef><transposeDiatonic>7</transposeDiatonic><transposeChromatic>12</transposeChromatic><Channel><program value="72"/></Channel></Instrument>
+</Part>
+<Staff id="1">
+<VBox><height>6</height><Text><style>title</style><text>SHAR-11_articulations</text></Text></VBox>
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Dynamic><subtype>p</subtype></Dynamic>
+<Chord><eid>Ng_joQ+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Og_SkS+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>Pg_BgU+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Qg_wbW+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>Rg_fXY+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Sg_OTa+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>Tg_9Oc+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Ug_sKe+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>Vg_bGg+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Wg_KCi+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>Xg_59j+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Yg_o5l+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>Zg_X1n+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>ag_Gxp+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>bg_1sr+</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>cg_kot+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+</voice>
+<LayoutBreak><subtype>line</subtype></LayoutBreak>
+</Measure>
+<Measure>
+<voice>
+<Dynamic><subtype>f</subtype></Dynamic>
+<Chord><eid>dg_Tkv+</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>eg_Cgx+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>fg_xbz+</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>gg_gX1+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>hg_PT3+</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>ig_+O5+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>jg_tK7+</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>kg_cG9+</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>lg_LC/+</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>mg_69A/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>ng_p5C/</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>og_Y1E/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>pg_HxG/</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>qg_2sI/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>rg_loK/</eid><durationType>quarter</durationType><Articulation><subtype>articAccentAbove</subtype></Articulation><Note><eid>sg_UkM/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+</voice>
+<LayoutBreak><subtype>line</subtype></LayoutBreak>
+</Measure>
+<Measure>
+<voice>
+<Dynamic><subtype>p</subtype></Dynamic>
+<Chord><eid>tg_DgO/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>ug_ybQ/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>vg_hXS/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>wg_QTU/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>xg_/OW/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>yg_uKY/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>zg_dGa/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>0g_MCc/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>1g_79d/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>2g_q5f/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>3g_Z1h/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>4g_Ixj/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>5g_3sl/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>6g_mon/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>7g_Vkp/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>8g_Egr/</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="2">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Dynamic><subtype>p</subtype></Dynamic>
+<Chord><eid>9g_zbt/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>+g_iXv/</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>/g_RTx/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Ah_APz/</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Bh_vK1/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Ch_eG3/</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Dh_NC5/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Eh_896/</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>Fh_r58/</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Gh_a1+/</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Hh_JxAAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Ih_4sCAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Jh_noEAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Kh_WkGAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Lh_FgIAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Mh_0bKAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Dynamic><subtype>mf</subtype></Dynamic>
+<Chord><eid>Nh_jXMAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Oh_STOAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Ph_BPQAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Qh_wKSAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Rh_fGUAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Sh_OCWAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Th_99XAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Uh_s5ZAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>Vh_b1bAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Wh_KxdAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Xh_5sfAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>Yh_oohAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Zh_XkjAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>ah_GglAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>bh_1bnAB</eid><durationType>quarter</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>ch_kXpAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Dynamic><subtype>p</subtype></Dynamic>
+<Chord><eid>dh_TTrAB</eid><durationType>half</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>eh_CPtAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>fh_xKvAB</eid><durationType>half</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>gh_gGxAB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hh_PCzAB</eid><durationType>half</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>ih_+90AB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>jh_t52AB</eid><durationType>half</durationType><Articulation><subtype>articStaccatoAbove</subtype></Articulation><Note><eid>kh_c14AB</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+</Score>
+</museScore>

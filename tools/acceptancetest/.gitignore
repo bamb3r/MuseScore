@@ -1,0 +1,22 @@
+# Keep only what's needed to repeat an acceptance test run:
+# HOWTO.md, run_at.sh, keep_on_screen.sh, acs/ (AC text taken from Jira),
+# testflow/ (tests, helpers, runner scripts, input data) and vtest/scores + vtest/input (render inputs).
+# Everything a run produces is ignored below.
+
+# Lock held by run_at.sh during a GUI run
+.lock/
+
+# Run output: Testflow logs, user data, unit-test and vtest logs, converter output
+logs/
+
+# Rendered PNGs (made again by vtest-generate-pngs.sh)
+vtest/renders/
+
+# Per-run findings and the stitched report (written fresh each run)
+results/
+reports/
+
+# One-off debugging scripts
+testflow/*_probe.js
+
+.DS_Store

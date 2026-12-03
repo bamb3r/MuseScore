@@ -1,0 +1,12 @@
+{
+    "uri": "extension://at/err",
+    "type": "composite",
+    "title": "AT Err",
+    "description": "Acceptance test fixture that fails",
+    "version": "1.0",
+    "ui_context": "Any",
+    "actions": [
+        { "code": "throw", "type": "macros", "title": "AT Err Throw", "path": "main.js" },
+        { "code": "badform", "type": "form", "title": "AT Err Bad Form", "path": "Bad.qml" }
+    ]
+}

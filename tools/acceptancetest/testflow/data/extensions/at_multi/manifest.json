@@ -1,0 +1,14 @@
+{
+    "uri": "extension://at/multi",
+    "type": "composite",
+    "title": "AT Multi",
+    "description": "Acceptance test fixture with several parts",
+    "category": "composing-arranging-tools",
+    "thumbnail": "thumb.png",
+    "version": "2.0",
+    "actions": [
+        { "code": "configure", "type": "form", "title": "AT Multi Configure", "path": "Main.qml" },
+        { "code": "add", "type": "macros", "title": "AT Multi Add", "path": "add.js" },
+        { "code": "hidden", "type": "macros", "title": "AT Multi Hidden", "path": "add.js", "func": "hidden", "show_on_appmenu": false }
+    ]
+}

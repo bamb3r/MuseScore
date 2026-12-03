@@ -1,0 +1,9 @@
+{
+    "uri": "extension://at/fs",
+    "type": "macros",
+    "title": "AT FS",
+    "description": "Acceptance test fixture for file system permissions",
+    "version": "1.0",
+    "ui_context": "Any",
+    "actions": [ { "code": "run", "title": "AT FS Run", "path": "main.js" } ]
+}

@@ -1,0 +1,9 @@
+{
+    "uri": "extension://at/cli",
+    "type": "macros",
+    "title": "AT CLI",
+    "description": "Acceptance test fixture for command-line conversion",
+    "version": "1.0",
+    "ui_context": "Any",
+    "actions": [ { "code": "main", "title": "AT CLI Run", "path": "main.js" } ]
+}

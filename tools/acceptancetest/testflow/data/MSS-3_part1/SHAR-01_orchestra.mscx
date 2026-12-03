@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<museScore version="5.00">
+<programVersion>5.0.0</programVersion>
+<Score>
+<Division>480</Division>
+<Style><pageWidth>8.27</pageWidth><pageHeight>11.69</pageHeight><Spatium>1.5</Spatium></Style>
+<showInvisible>1</showInvisible><showUnprintable>1</showUnprintable><showFrames>1</showFrames><showMargins>0</showMargins>
+<metaTag name="workTitle">SHAR-01_orchestra</metaTag>
+<Part id="1">
+<Staff id="1"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Flute 1</trackName>
+<Instrument id="flute"><InstrumentLabel><longName>Flute</longName><shortName>Fl.</shortName><number>1</number></InstrumentLabel><trackName>Flute</trackName><instrumentId>wind.flutes.flute</instrumentId><Channel><program value="73"/></Channel></Instrument>
+</Part>
+<Part id="2">
+<Staff id="2"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Flute 2</trackName>
+<Instrument id="flute"><InstrumentLabel><longName>Flute</longName><shortName>Fl.</shortName><number>2</number></InstrumentLabel><trackName>Flute</trackName><instrumentId>wind.flutes.flute</instrumentId><Channel><program value="73"/></Channel></Instrument>
+</Part>
+<Part id="3">
+<Staff id="3"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Oboe</trackName>
+<Instrument id="oboe"><InstrumentLabel><longName>Oboe</longName><shortName>Ob.</shortName></InstrumentLabel><trackName>Oboe</trackName><instrumentId>wind.reed.oboe</instrumentId><Channel><program value="68"/></Channel></Instrument>
+</Part>
+<Part id="4">
+<Staff id="4"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Horn in F 1</trackName>
+<Instrument id="horn"><InstrumentLabel><longName>Horn in F</longName><shortName>Hn.</shortName><number>1</number></InstrumentLabel><trackName>Horn in F</trackName><instrumentId>brass.french-horn</instrumentId><transposeDiatonic>-4</transposeDiatonic><transposeChromatic>-7</transposeChromatic><Channel><program value="60"/></Channel></Instrument>
+</Part>
+<Part id="5">
+<Staff id="5"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Horn in F 2</trackName>
+<Instrument id="horn"><InstrumentLabel><longName>Horn in F</longName><shortName>Hn.</shortName><number>2</number></InstrumentLabel><trackName>Horn in F</trackName><instrumentId>brass.french-horn</instrumentId><transposeDiatonic>-4</transposeDiatonic><transposeChromatic>-7</transposeChromatic><Channel><program value="60"/></Channel></Instrument>
+</Part>
+<Part id="6">
+<Staff id="6"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Horn in F 3</trackName>
+<Instrument id="horn"><InstrumentLabel><longName>Horn in F</longName><shortName>Hn.</shortName><number>3</number></InstrumentLabel><trackName>Horn in F</trackName><instrumentId>brass.french-horn</instrumentId><transposeDiatonic>-4</transposeDiatonic><transposeChromatic>-7</transposeChromatic><Channel><program value="60"/></Channel></Instrument>
+</Part>
+<Part id="7">
+<Staff id="7"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Horn in F 4</trackName>
+<Instrument id="horn"><InstrumentLabel><longName>Horn in F</longName><shortName>Hn.</shortName><number>4</number></InstrumentLabel><trackName>Horn in F</trackName><instrumentId>brass.french-horn</instrumentId><transposeDiatonic>-4</transposeDiatonic><transposeChromatic>-7</transposeChromatic><Channel><program value="60"/></Channel></Instrument>
+</Part>
+<Part id="8">
+<Staff id="8"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Soprano 1</trackName>
+<Instrument id="soprano"><InstrumentLabel><longName>Soprano</longName><shortName>S.</shortName><number>1</number></InstrumentLabel><trackName>Soprano</trackName><instrumentId>voice.soprano</instrumentId><Channel><program value="52"/></Channel></Instrument>
+</Part>
+<Part id="9">
+<Staff id="9"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Soprano 2</trackName>
+<Instrument id="soprano"><InstrumentLabel><longName>Soprano</longName><shortName>S.</shortName><number>2</number></InstrumentLabel><trackName>Soprano</trackName><instrumentId>voice.soprano</instrumentId><Channel><program value="52"/></Channel></Instrument>
+</Part>
+<Part id="10">
+<Staff id="10"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Violin 1</trackName>
+<Instrument id="violin"><InstrumentLabel><longName>Violin</longName><shortName>Vln.</shortName><number>1</number></InstrumentLabel><trackName>Violin</trackName><instrumentId>strings.violin</instrumentId><Channel><program value="40"/></Channel></Instrument>
+</Part>
+<Part id="11">
+<Staff id="11"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Violin 2</trackName>
+<Instrument id="violin"><InstrumentLabel><longName>Violin</longName><shortName>Vln.</shortName><number>2</number></InstrumentLabel><trackName>Violin</trackName><instrumentId>strings.violin</instrumentId><Channel><program value="40"/></Channel></Instrument>
+</Part>
+<Staff id="1">
+<VBox><height>6</height><Text><style>title</style><text>SHAR-01_orchestra</text></Text></VBox>
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>pP_HSPe</eid><durationType>quarter</durationType><Note><eid>qP_2NRe</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>rP_lJTe</eid><durationType>quarter</durationType><Note><eid>sP_UFVe</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>tP_DBXe</eid><durationType>quarter</durationType><Note><eid>uP_y8Ye</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>vP_h4ae</eid><durationType>quarter</durationType><Note><eid>wP_Q0ce</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>xP_/vee</eid><durationType>quarter</durationType><Note><eid>yP_urge</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>zP_dnie</eid><durationType>quarter</durationType><Note><eid>0P_Mjke</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>1P_7eme</eid><durationType>quarter</durationType><Note><eid>2P_qaoe</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>3P_ZWqe</eid><durationType>quarter</durationType><Note><eid>4P_ISse</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>5P_3Nue</eid><durationType>quarter</durationType><Note><eid>6P_mJwe</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>7P_VFye</eid><durationType>quarter</durationType><Note><eid>8P_EB0e</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>9P_z81e</eid><durationType>quarter</durationType><Note><eid>+P_i43e</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>/P_R05e</eid><durationType>quarter</durationType><Note><eid>AQ_Aw7e</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>BQ_vr9e</eid><durationType>quarter</durationType><Note><eid>CQ_en/e</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>DQ_NjBf</eid><durationType>quarter</durationType><Note><eid>EQ_8eDf</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>FQ_raFf</eid><durationType>quarter</durationType><Note><eid>GQ_aWHf</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>HQ_JSJf</eid><durationType>quarter</durationType><Note><eid>IQ_4NLf</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="2">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>JQ_nJNf</eid><durationType>quarter</durationType><Note><eid>KQ_WFPf</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>LQ_FBRf</eid><durationType>quarter</durationType><Note><eid>MQ_08Sf</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>NQ_j4Uf</eid><durationType>quarter</durationType><Note><eid>OQ_S0Wf</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>PQ_BwYf</eid><durationType>quarter</durationType><Note><eid>QQ_wraf</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>RQ_fncf</eid><durationType>quarter</durationType><Note><eid>SQ_Ojef</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>TQ_9egf</eid><durationType>quarter</durationType><Note><eid>UQ_saif</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>VQ_bWkf</eid><durationType>quarter</durationType><Note><eid>WQ_KSmf</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>XQ_5Nof</eid><durationType>quarter</durationType><Note><eid>YQ_oJqf</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>ZQ_XFsf</eid><durationType>quarter</durationType><Note><eid>aQ_GBuf</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>bQ_18vf</eid><durationType>quarter</durationType><Note><eid>cQ_k4xf</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>dQ_T0zf</eid><durationType>quarter</durationType><Note><eid>eQ_Cw1f</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>fQ_xr3f</eid><durationType>quarter</durationType><Note><eid>gQ_gn5f</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hQ_Pj7f</eid><durationType>quarter</durationType><Note><eid>iQ_+e9f</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>jQ_ta/f</eid><durationType>quarter</durationType><Note><eid>kQ_cWBg</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>lQ_LSDg</eid><durationType>quarter</durationType><Note><eid>mQ_6NFg</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>nQ_pJHg</eid><durationType>quarter</durationType><Note><eid>oQ_YFJg</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="3">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>pQ_HBLg</eid><durationType>quarter</durationType><Note><eid>qQ_28Mg</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>rQ_l4Og</eid><durationType>quarter</durationType><Note><eid>sQ_U0Qg</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>tQ_DwSg</eid><durationType>quarter</durationType><Note><eid>uQ_yrUg</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>vQ_hnWg</eid><durationType>quarter</durationType><Note><eid>wQ_QjYg</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>xQ_/eag</eid><durationType>quarter</durationType><Note><eid>yQ_uacg</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>zQ_dWeg</eid><durationType>quarter</durationType><Note><eid>0Q_MSgg</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>1Q_7Nig</eid><durationType>quarter</durationType><Note><eid>2Q_qJkg</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>3Q_ZFmg</eid><durationType>quarter</durationType><Note><eid>4Q_IBog</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>5Q_38pg</eid><durationType>quarter</durationType><Note><eid>6Q_m4rg</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>7Q_V0tg</eid><durationType>quarter</durationType><Note><eid>8Q_Ewvg</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>9Q_zrxg</eid><durationType>quarter</durationType><Note><eid>+Q_inzg</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>/Q_Rj1g</eid><durationType>quarter</durationType><Note><eid>AR_Af3g</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>BR_va5g</eid><durationType>quarter</durationType><Note><eid>CR_eW7g</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>DR_NS9g</eid><durationType>quarter</durationType><Note><eid>ER_8N/g</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>FR_rJBh</eid><durationType>quarter</durationType><Note><eid>GR_aFDh</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>HR_JBFh</eid><durationType>quarter</durationType><Note><eid>IR_48Gh</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="4">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>JR_n4Ih</eid><durationType>quarter</durationType><Note><eid>KR_W0Kh</eid><pitch>67</pitch><tpc>15</tpc><tpc2>16</tpc2></Note></Chord>
+<Chord><eid>LR_FwMh</eid><durationType>quarter</durationType><Note><eid>MR_0rOh</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>NR_jnQh</eid><durationType>quarter</durationType><Note><eid>OR_SjSh</eid><pitch>71</pitch><tpc>19</tpc><tpc2>20</tpc2></Note></Chord>
+<Chord><eid>PR_BfUh</eid><durationType>quarter</durationType><Note><eid>QR_waWh</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>RR_fWYh</eid><durationType>quarter</durationType><Note><eid>SR_OSah</eid><pitch>67</pitch><tpc>15</tpc><tpc2>16</tpc2></Note></Chord>
+<Chord><eid>TR_9Nch</eid><durationType>quarter</durationType><Note><eid>UR_sJeh</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>VR_bFgh</eid><durationType>quarter</durationType><Note><eid>WR_KBih</eid><pitch>71</pitch><tpc>19</tpc><tpc2>20</tpc2></Note></Chord>
+<Chord><eid>XR_58jh</eid><durationType>quarter</durationType><Note><eid>YR_o4lh</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>ZR_X0nh</eid><durationType>quarter</durationType><Note><eid>aR_Gwph</eid><pitch>67</pitch><tpc>15</tpc><tpc2>16</tpc2></Note></Chord>
+<Chord><eid>bR_1rrh</eid><durationType>quarter</durationType><Note><eid>cR_knth</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>dR_Tjvh</eid><durationType>quarter</durationType><Note><eid>eR_Cfxh</eid><pitch>71</pitch><tpc>19</tpc><tpc2>20</tpc2></Note></Chord>
+<Chord><eid>fR_xazh</eid><durationType>quarter</durationType><Note><eid>gR_gW1h</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hR_PS3h</eid><durationType>quarter</durationType><Note><eid>iR_+N5h</eid><pitch>67</pitch><tpc>15</tpc><tpc2>16</tpc2></Note></Chord>
+<Chord><eid>jR_tJ7h</eid><durationType>quarter</durationType><Note><eid>kR_cF9h</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>lR_LB/h</eid><durationType>quarter</durationType><Note><eid>mR_68Ai</eid><pitch>71</pitch><tpc>19</tpc><tpc2>20</tpc2></Note></Chord>
+<Chord><eid>nR_p4Ci</eid><durationType>quarter</durationType><Note><eid>oR_Y0Ei</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="5">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>pR_HwGi</eid><durationType>quarter</durationType><Note><eid>qR_2rIi</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>rR_lnKi</eid><durationType>quarter</durationType><Note><eid>sR_UjMi</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+<Chord><eid>tR_DfOi</eid><durationType>quarter</durationType><Note><eid>uR_yaQi</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>vR_hWSi</eid><durationType>quarter</durationType><Note><eid>wR_QSUi</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>xR_/NWi</eid><durationType>quarter</durationType><Note><eid>yR_uJYi</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>zR_dFai</eid><durationType>quarter</durationType><Note><eid>0R_MBci</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+<Chord><eid>1R_78di</eid><durationType>quarter</durationType><Note><eid>2R_q4fi</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>3R_Z0hi</eid><durationType>quarter</durationType><Note><eid>4R_Iwji</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>5R_3rli</eid><durationType>quarter</durationType><Note><eid>6R_mnni</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>7R_Vjpi</eid><durationType>quarter</durationType><Note><eid>8R_Efri</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+<Chord><eid>9R_zati</eid><durationType>quarter</durationType><Note><eid>+R_iWvi</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>/R_RSxi</eid><durationType>quarter</durationType><Note><eid>AS_AOzi</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>BS_vJ1i</eid><durationType>quarter</durationType><Note><eid>CS_eF3i</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>DS_NB5i</eid><durationType>quarter</durationType><Note><eid>ES_886i</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+<Chord><eid>FS_r48i</eid><durationType>quarter</durationType><Note><eid>GS_a0+i</eid><pitch>69</pitch><tpc>17</tpc><tpc2>18</tpc2></Note></Chord>
+<Chord><eid>HS_JwAj</eid><durationType>quarter</durationType><Note><eid>IS_4rCj</eid><pitch>65</pitch><tpc>13</tpc><tpc2>14</tpc2></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="6">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>JS_nnEj</eid><durationType>quarter</durationType><Note><eid>KS_WjGj</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>LS_FfIj</eid><durationType>quarter</durationType><Note><eid>MS_0aKj</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>NS_jWMj</eid><durationType>quarter</durationType><Note><eid>OS_SSOj</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>PS_BOQj</eid><durationType>quarter</durationType><Note><eid>QS_wJSj</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>RS_fFUj</eid><durationType>quarter</durationType><Note><eid>SS_OBWj</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>TS_98Xj</eid><durationType>quarter</durationType><Note><eid>US_s4Zj</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>VS_b0bj</eid><durationType>quarter</durationType><Note><eid>WS_Kwdj</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>XS_5rfj</eid><durationType>quarter</durationType><Note><eid>YS_onhj</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>ZS_Xjjj</eid><durationType>quarter</durationType><Note><eid>aS_Gflj</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>bS_1anj</eid><durationType>quarter</durationType><Note><eid>cS_kWpj</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>dS_TSrj</eid><durationType>quarter</durationType><Note><eid>eS_COtj</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>fS_xJvj</eid><durationType>quarter</durationType><Note><eid>gS_gFxj</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hS_PBzj</eid><durationType>quarter</durationType><Note><eid>iS_+80j</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>jS_t42j</eid><durationType>quarter</durationType><Note><eid>kS_c04j</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>lS_Lw6j</eid><durationType>quarter</durationType><Note><eid>mS_6r8j</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>nS_pn+j</eid><durationType>quarter</durationType><Note><eid>oS_YjAk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="7">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>pS_HfCk</eid><durationType>quarter</durationType><Note><eid>qS_2aEk</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>rS_lWGk</eid><durationType>quarter</durationType><Note><eid>sS_USIk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>tS_DOKk</eid><durationType>quarter</durationType><Note><eid>uS_yJMk</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>vS_hFOk</eid><durationType>quarter</durationType><Note><eid>wS_QBQk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>xS_/8Rk</eid><durationType>quarter</durationType><Note><eid>yS_u4Tk</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>zS_d0Vk</eid><durationType>quarter</durationType><Note><eid>0S_MwXk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>1S_7rZk</eid><durationType>quarter</durationType><Note><eid>2S_qnbk</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>3S_Zjdk</eid><durationType>quarter</durationType><Note><eid>4S_Iffk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>5S_3ahk</eid><durationType>quarter</durationType><Note><eid>6S_mWjk</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>7S_VSlk</eid><durationType>quarter</durationType><Note><eid>8S_EOnk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>9S_zJpk</eid><durationType>quarter</durationType><Note><eid>+S_iFrk</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>/S_RBtk</eid><durationType>quarter</durationType><Note><eid>AT_A9uk</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>BT_v4wk</eid><durationType>quarter</durationType><Note><eid>CT_e0yk</eid><pitch>60</pitch><tpc>14</tpc><tpc2>15</tpc2></Note></Chord>
+<Chord><eid>DT_Nw0k</eid><durationType>quarter</durationType><Note><eid>ET_8r2k</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+<Chord><eid>FT_rn4k</eid><durationType>quarter</durationType><Note><eid>GT_aj6k</eid><pitch>64</pitch><tpc>18</tpc><tpc2>19</tpc2></Note></Chord>
+<Chord><eid>HT_Jf8k</eid><durationType>quarter</durationType><Note><eid>IT_4a+k</eid><pitch>62</pitch><tpc>16</tpc><tpc2>17</tpc2></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="8">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>JT_nWAl</eid><durationType>quarter</durationType><Note><eid>KT_WSCl</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>LT_FOEl</eid><durationType>quarter</durationType><Note><eid>MT_0JGl</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>NT_jFIl</eid><durationType>quarter</durationType><Note><eid>OT_SBKl</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>PT_B9Ll</eid><durationType>quarter</durationType><Note><eid>QT_w4Nl</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>RT_f0Pl</eid><durationType>quarter</durationType><Note><eid>ST_OwRl</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>TT_9rTl</eid><durationType>quarter</durationType><Note><eid>UT_snVl</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>VT_bjXl</eid><durationType>quarter</durationType><Note><eid>WT_KfZl</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>XT_5abl</eid><durationType>quarter</durationType><Note><eid>YT_oWdl</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>ZT_XSfl</eid><durationType>quarter</durationType><Note><eid>aT_GOhl</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>bT_1Jjl</eid><durationType>quarter</durationType><Note><eid>cT_kFll</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>dT_TBnl</eid><durationType>quarter</durationType><Note><eid>eT_C9ol</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>fT_x4ql</eid><durationType>quarter</durationType><Note><eid>gT_g0sl</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hT_Pwul</eid><durationType>quarter</durationType><Note><eid>iT_+rwl</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>jT_tnyl</eid><durationType>quarter</durationType><Note><eid>kT_cj0l</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>lT_Lf2l</eid><durationType>quarter</durationType><Note><eid>mT_6a4l</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>nT_pW6l</eid><durationType>quarter</durationType><Note><eid>oT_YS8l</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="9">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>pT_HO+l</eid><durationType>quarter</durationType><Note><eid>qT_2JAm</eid><pitch>69</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>rT_lFCm</eid><durationType>quarter</durationType><Note><eid>sT_UBEm</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+<Chord><eid>tT_D9Fm</eid><durationType>quarter</durationType><Note><eid>uT_y4Hm</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>vT_h0Jm</eid><durationType>quarter</durationType><Note><eid>wT_QwLm</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>xT_/rNm</eid><durationType>quarter</durationType><Note><eid>yT_unPm</eid><pitch>69</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>zT_djRm</eid><durationType>quarter</durationType><Note><eid>0T_MfTm</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+<Chord><eid>1T_7aVm</eid><durationType>quarter</durationType><Note><eid>2T_qWXm</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>3T_ZSZm</eid><durationType>quarter</durationType><Note><eid>4T_IObm</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>5T_3Jdm</eid><durationType>quarter</durationType><Note><eid>6T_mFfm</eid><pitch>69</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>7T_VBhm</eid><durationType>quarter</durationType><Note><eid>8T_E9im</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+<Chord><eid>9T_z4km</eid><durationType>quarter</durationType><Note><eid>+T_i0mm</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>/T_Rwom</eid><durationType>quarter</durationType><Note><eid>AU_Asqm</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>BU_vnsm</eid><durationType>quarter</durationType><Note><eid>CU_ejum</eid><pitch>69</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>DU_Nfwm</eid><durationType>quarter</durationType><Note><eid>EU_8aym</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+<Chord><eid>FU_rW0m</eid><durationType>quarter</durationType><Note><eid>GU_aS2m</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>HU_JO4m</eid><durationType>quarter</durationType><Note><eid>IU_4J6m</eid><pitch>71</pitch><tpc>19</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="10">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>JU_nF8m</eid><durationType>quarter</durationType><Note><eid>KU_WB+m</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>LU_F9/m</eid><durationType>quarter</durationType><Note><eid>MU_04Bn</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>NU_j0Dn</eid><durationType>quarter</durationType><Note><eid>OU_SwFn</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>PU_BsHn</eid><durationType>quarter</durationType><Note><eid>QU_wnJn</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>RU_fjLn</eid><durationType>quarter</durationType><Note><eid>SU_OfNn</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>TU_9aPn</eid><durationType>quarter</durationType><Note><eid>UU_sWRn</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>VU_bSTn</eid><durationType>quarter</durationType><Note><eid>WU_KOVn</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>XU_5JXn</eid><durationType>quarter</durationType><Note><eid>YU_oFZn</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>ZU_XBbn</eid><durationType>quarter</durationType><Note><eid>aU_G9cn</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>bU_14en</eid><durationType>quarter</durationType><Note><eid>cU_k0gn</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>dU_Twin</eid><durationType>quarter</durationType><Note><eid>eU_Cskn</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>fU_xnmn</eid><durationType>quarter</durationType><Note><eid>gU_gjon</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hU_Pfqn</eid><durationType>quarter</durationType><Note><eid>iU_+asn</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>jU_tWun</eid><durationType>quarter</durationType><Note><eid>kU_cSwn</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>lU_LOyn</eid><durationType>quarter</durationType><Note><eid>mU_6J0n</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>nU_pF2n</eid><durationType>quarter</durationType><Note><eid>oU_YB4n</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="11">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>pU_H95n</eid><durationType>quarter</durationType><Note><eid>qU_247n</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>rU_l09n</eid><durationType>quarter</durationType><Note><eid>sU_Uw/n</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>tU_DsBo</eid><durationType>quarter</durationType><Note><eid>uU_ynDo</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>vU_hjFo</eid><durationType>quarter</durationType><Note><eid>wU_QfHo</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>xU_/aJo</eid><durationType>quarter</durationType><Note><eid>yU_uWLo</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>zU_dSNo</eid><durationType>quarter</durationType><Note><eid>0U_MOPo</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>1U_7JRo</eid><durationType>quarter</durationType><Note><eid>2U_qFTo</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>3U_ZBVo</eid><durationType>quarter</durationType><Note><eid>4U_I9Wo</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>5U_34Yo</eid><durationType>quarter</durationType><Note><eid>6U_m0ao</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>7U_Vwco</eid><durationType>quarter</durationType><Note><eid>8U_Eseo</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>9U_zngo</eid><durationType>quarter</durationType><Note><eid>+U_ijio</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>/U_Rfko</eid><durationType>quarter</durationType><Note><eid>AV_Abmo</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>BV_vWoo</eid><durationType>quarter</durationType><Note><eid>CV_eSqo</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>DV_NOso</eid><durationType>quarter</durationType><Note><eid>EV_8Juo</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>FV_rFwo</eid><durationType>quarter</durationType><Note><eid>GV_aByo</eid><pitch>76</pitch><tpc>18</tpc></Note></Chord>
+<Chord><eid>HV_J9zo</eid><durationType>quarter</durationType><Note><eid>IV_441o</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+</Score>
+</museScore>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<museScore version="5.00">
+<programVersion>5.0.0</programVersion>
+<Score>
+<Division>480</Division>
+<Style><pageWidth>8.27</pageWidth><pageHeight>11.69</pageHeight><Spatium>1.5</Spatium></Style>
+<showInvisible>1</showInvisible><showUnprintable>1</showUnprintable><showFrames>1</showFrames><showMargins>0</showMargins>
+<metaTag name="workTitle">SHAR-09_piccolos</metaTag>
+<Part id="1">
+<Staff id="1"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Piccolo 1</trackName>
+<Instrument id="piccolo"><InstrumentLabel><longName>Piccolo</longName><shortName>Picc.</shortName><number>1</number></InstrumentLabel><trackName>Piccolo</trackName><instrumentId>wind.flutes.flute.piccolo</instrumentId><concertClef>G8va</concertClef><transposingClef>G</transposingClef><transposeDiatonic>7</transposeDiatonic><transposeChromatic>12</transposeChromatic><Channel><program value="72"/></Channel></Instrument>
+</Part>
+<Part id="2">
+<Staff id="2"><StaffType group="pitched"><name>stdNormal</name></StaffType></Staff>
+<trackName>Piccolo 2</trackName>
+<Instrument id="piccolo"><InstrumentLabel><longName>Piccolo</longName><shortName>Picc.</shortName><number>2</number></InstrumentLabel><trackName>Piccolo</trackName><instrumentId>wind.flutes.flute.piccolo</instrumentId><concertClef>G8va</concertClef><transposingClef>G</transposingClef><transposeDiatonic>7</transposeDiatonic><transposeChromatic>12</transposeChromatic><Channel><program value="72"/></Channel></Instrument>
+</Part>
+<Staff id="1">
+<VBox><height>6</height><Text><style>title</style><text>SHAR-09_piccolos</text></Text></VBox>
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>Rb_fst0</eid><durationType>quarter</durationType><Note><eid>Sb_Oov0</eid><pitch>76</pitch><tpc>18</tpc></Note><Note><eid>Tb_9jx0</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+<Chord><eid>Ub_sfz0</eid><durationType>quarter</durationType><Note><eid>Vb_bb10</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>Wb_KX30</eid><durationType>half</durationType><Note><eid>Xb_5S50</eid><pitch>76</pitch><tpc>18</tpc></Note><Note><eid>Yb_oO70</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>Zb_XK90</eid><durationType>quarter</durationType><Note><eid>ab_GG/0</eid><pitch>76</pitch><tpc>18</tpc></Note><Note><eid>bb_1BB1</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+<Chord><eid>cb_k9C1</eid><durationType>quarter</durationType><Note><eid>db_T5E1</eid><pitch>77</pitch><tpc>13</tpc></Note></Chord>
+<Chord><eid>eb_C1G1</eid><durationType>half</durationType><Note><eid>fb_xwI1</eid><pitch>76</pitch><tpc>18</tpc></Note><Note><eid>gb_gsK1</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+</voice>
+<LayoutBreak><subtype>line</subtype></LayoutBreak>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>hb_PoM1</eid><durationType>quarter</durationType><Note><eid>ib_+jO1</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+<Chord><eid>jb_tfQ1</eid><durationType>quarter</durationType><Note><eid>kb_cbS1</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>lb_LXU1</eid><durationType>half</durationType><Note><eid>mb_6SW1</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+</voice>
+<voice>
+<Chord><eid>nb_pOY1</eid><durationType>half</durationType><Note><eid>ob_YKa1</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>pb_HGc1</eid><durationType>half</durationType><Note><eid>qb_2Be1</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>rb_l9f1</eid><durationType>quarter</durationType><Note><eid>sb_U5h1</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+<Chord><eid>tb_D1j1</eid><durationType>quarter</durationType><Note><eid>ub_ywl1</eid><pitch>81</pitch><tpc>17</tpc></Note></Chord>
+<Chord><eid>vb_hsn1</eid><durationType>half</durationType><Note><eid>wb_Qop1</eid><pitch>79</pitch><tpc>15</tpc></Note></Chord>
+</voice>
+<voice>
+<Chord><eid>xb_/jr1</eid><durationType>half</durationType><Note><eid>yb_uft1</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>zb_dbv1</eid><durationType>half</durationType><Note><eid>0b_MXx1</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+<Staff id="2">
+<Measure>
+<voice>
+<KeySig><concertKey>0</concertKey></KeySig><TimeSig><sigN>4</sigN><sigD>4</sigD></TimeSig>
+<Chord><eid>1b_7Sz1</eid><durationType>quarter</durationType><Note><eid>2b_qO11</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>3b_ZK31</eid><durationType>quarter</durationType><Note><eid>4b_IG51</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>5b_3B71</eid><durationType>half</durationType><Note><eid>6b_m981</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>7b_V5+1</eid><durationType>quarter</durationType><Note><eid>8b_E1A2</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>9b_zwC2</eid><durationType>quarter</durationType><Note><eid>+b_isE2</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>/b_RoG2</eid><durationType>half</durationType><Note><eid>Ac_AkI2</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>Bc_vfK2</eid><durationType>quarter</durationType><Note><eid>Cc_ebM2</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Dc_NXO2</eid><durationType>quarter</durationType><Note><eid>Ec_8SQ2</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>Fc_rOS2</eid><durationType>half</durationType><Note><eid>Gc_aKU2</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+<Measure>
+<voice>
+<Chord><eid>Hc_JGW2</eid><durationType>quarter</durationType><Note><eid>Ic_4BY2</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+<Chord><eid>Jc_n9Z2</eid><durationType>quarter</durationType><Note><eid>Kc_W5b2</eid><pitch>74</pitch><tpc>16</tpc></Note></Chord>
+<Chord><eid>Lc_F1d2</eid><durationType>half</durationType><Note><eid>Mc_0wf2</eid><pitch>72</pitch><tpc>14</tpc></Note></Chord>
+</voice>
+</Measure>
+</Staff>
+</Score>
+</museScore>

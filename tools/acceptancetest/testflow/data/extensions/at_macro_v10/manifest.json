@@ -1,0 +1,12 @@
+{
+    "uri": "extension://at/macro",
+    "type": "macros",
+    "title": "AT Macro",
+    "description": "Acceptance test macro fixture, version 1.0",
+    "version": "1.0",
+    "apiversion": 2,
+    "ui_context": "Any",
+    "actions": [
+        { "code": "run", "title": "AT Macro Run", "path": "main.js", "show_on_toolbar": true }
+    ]
+}
